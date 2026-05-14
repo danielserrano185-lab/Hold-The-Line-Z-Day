@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: c2baa9df46ead82418b0346fd25f1206
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6895656899382069142
+    second: WhDRzOmB_0
+  - first:
+      213: -4524080782859206526
+    second: WhDRzOmB_1
+  - first:
+      213: -6707599046613416890
+    second: WhDRzOmB_2
+  - first:
+      213: 3131414387249027036
+    second: WhDRzOmB_3
+  - first:
+      213: 514184107219298331
+    second: WhDRzOmB_4
+  - first:
+      213: -4709276484475963486
+    second: WhDRzOmB_5
+  - first:
+      213: 1539625410967423429
+    second: WhDRzOmB_6
+  - first:
+      213: 7766006387357754639
+    second: WhDRzOmB_7
+  - first:
+      213: -2680777441344197365
+    second: WhDRzOmB_8
+  - first:
+      213: 4500140473890158369
+    second: WhDRzOmB_9
+  - first:
+      213: 389215273613380085
+    second: WhDRzOmB_10
+  - first:
+      213: -4919606089052981048
+    second: WhDRzOmB_11
+  - first:
+      213: -4846049325217146212
+    second: WhDRzOmB_12
+  - first:
+      213: 7255748739411705563
+    second: WhDRzOmB_13
+  - first:
+      213: 6959245663336420182
+    second: WhDRzOmB_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WhDRzOmB_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 187
+        width: 1241
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a683c53b594bd40a0800000000000000
+      internalID: -6895656899382069142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_1
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 179
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28081826f7c3731c0800000000000000
+      internalID: -4524080782859206526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 169
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644cbda9432d9e2a0800000000000000
+      internalID: -6707599046613416890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_3
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 176
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd796845bc4057b20800000000000000
+      internalID: 3131414387249027036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_4
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 181
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1825f3a8bfb22700800000000000000
+      internalID: 514184107219298331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_5
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 172
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7b5b9fcf945aeb0800000000000000
+      internalID: -4709276484475963486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_6
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 182
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9c0eb6729dd5510800000000000000
+      internalID: 1539625410967423429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_7
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 182
+        width: 51
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05afd9c9a566cb60800000000000000
+      internalID: 7766006387357754639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_8
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 167
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d6cc6de17fbcad0800000000000000
+      internalID: -2680777441344197365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_9
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 167
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127b4911be5b37e30800000000000000
+      internalID: 4500140473890158369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_10
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 177
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9c1ecaa35c66500800000000000000
+      internalID: 389215273613380085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_11
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 167
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8f523c35c0abbb0800000000000000
+      internalID: -4919606089052981048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_12
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 145
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a196e60df5fbcb0800000000000000
+      internalID: -4846049325217146212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_13
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 119
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde7f10390991b460800000000000000
+      internalID: 7255748739411705563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhDRzOmB_14
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 121
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65358d32f05349060800000000000000
+      internalID: 6959245663336420182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WhDRzOmB_0: -6895656899382069142
+      WhDRzOmB_1: -4524080782859206526
+      WhDRzOmB_10: 389215273613380085
+      WhDRzOmB_11: -4919606089052981048
+      WhDRzOmB_12: -4846049325217146212
+      WhDRzOmB_13: 7255748739411705563
+      WhDRzOmB_14: 6959245663336420182
+      WhDRzOmB_2: -6707599046613416890
+      WhDRzOmB_3: 3131414387249027036
+      WhDRzOmB_4: 514184107219298331
+      WhDRzOmB_5: -4709276484475963486
+      WhDRzOmB_6: 1539625410967423429
+      WhDRzOmB_7: 7766006387357754639
+      WhDRzOmB_8: -2680777441344197365
+      WhDRzOmB_9: 4500140473890158369
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

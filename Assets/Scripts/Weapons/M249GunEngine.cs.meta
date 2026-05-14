@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e067e35458c99e4428eca176e849a70c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - firePoint: {instanceID: 0}
+  - muzzleFlash: {instanceID: 0}
+  - gunTransform: {instanceID: 0}
+  - crosshairsTexture: {fileID: 2800000, guid: f538f05c8e1822d488e9e7d7ce8da617, type: 3}
+  - shootSound: {instanceID: 0}
+  - reloadsound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
